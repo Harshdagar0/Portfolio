@@ -6,6 +6,16 @@ const view = { once: true, amount: 0.2 };
 
 const projects = [
   {
+    title: "Rocket — P2P Chat & File Transfer",
+    category: "Full Stack (WebRTC & NestJS)",
+    liveUrl: "https://rocket.harshdagar.in",
+    description:
+      "A private, real-time device-to-device chat and large file transfer web app powered by WebRTC data channels and Socket.IO signaling. Supports 6-digit room codes, QR code pairing, folder streaming, and optional end-to-end encryption (E2EE) passcodes.",
+    tags: ["React.js", "NestJS", "WebRTC", "Socket.IO", "E2EE", "TypeScript"],
+    featured: true,
+    status: "Active Development",
+  },
+  {
     title: "Doctor Appointment & Healthcare System",
     category: "Full Stack (MERN)",
     liveUrl: "https://doctor-appointment-sigma-ruby.vercel.app/",
@@ -56,7 +66,7 @@ function Project() {
         </p>
       </motion.div>
 
-      <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+      <div className="mt-10 grid gap-6 md:grid-cols-2">
         {projects.map((project, index) => (
           <motion.div
             key={project.title}
@@ -67,13 +77,21 @@ function Project() {
             className="group flex flex-col justify-between rounded-xl border border-zinc-800 bg-zinc-900/70 p-6 transition-all duration-300 hover:-translate-y-1 hover:border-zinc-700 hover:shadow-xl hover:shadow-cyan-500/5"
           >
             <div>
-              <div className="flex items-center justify-between text-xs text-zinc-400">
+              <div className="flex items-center justify-between gap-2 text-xs text-zinc-400">
                 <span className="rounded-full border border-cyan-500/30 bg-cyan-500/10 px-2.5 py-0.5 font-medium text-cyan-300">
                   {project.category}
                 </span>
-                {project.featured && (
-                  <span className="font-semibold text-amber-300">Featured</span>
-                )}
+                <div className="flex items-center gap-2">
+                  {project.status && (
+                    <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-0.5 font-medium text-emerald-300">
+                      <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                      {project.status}
+                    </span>
+                  )}
+                  {project.featured && (
+                    <span className="font-semibold text-amber-300">Featured</span>
+                  )}
+                </div>
               </div>
 
               <h3 className="mt-4 text-xl font-bold text-zinc-100 transition-colors group-hover:text-cyan-200">
@@ -109,15 +127,17 @@ function Project() {
                   <FiExternalLink className="text-sm" />
                   <span>Live Demo</span>
                 </a>
-                <a
-                  href={project.githubUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="flex flex-1 items-center justify-center gap-2 rounded-lg border border-zinc-700 bg-zinc-950 px-3 py-2 text-xs font-semibold text-zinc-300 transition-all hover:border-zinc-500 hover:bg-zinc-800 hover:text-white"
-                >
-                  <FaGithub className="text-sm" />
-                  <span>Code</span>
-                </a>
+                {project.githubUrl && (
+                  <a
+                    href={project.githubUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="flex flex-1 items-center justify-center gap-2 rounded-lg border border-zinc-700 bg-zinc-950 px-3 py-2 text-xs font-semibold text-zinc-300 transition-all hover:border-zinc-500 hover:bg-zinc-800 hover:text-white"
+                  >
+                    <FaGithub className="text-sm" />
+                    <span>Code</span>
+                  </a>
+                )}
               </div>
             </div>
           </motion.div>

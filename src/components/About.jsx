@@ -3,6 +3,12 @@ import { FaGraduationCap } from "react-icons/fa6";
 
 const educationList = [
   {
+    degree: "Master of Computer Applications (MCA)",
+    institution: "Dronacharya Government College",
+    location: "Gurugram, Haryana",
+    year: "2026 - Present",
+  },
+  {
     degree: "Bachelor of Computer Applications (BCA)",
     institution: "Trinity Institute of Professional Studies (GGSIPU)",
     location: "Dwarka, New Delhi",

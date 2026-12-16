@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { FaGithub, FaLinkedin } from "react-icons/fa";
-import { FaInstagram, FaBars, FaXmark } from "react-icons/fa6";
-import { FiDownload } from "react-icons/fi";
+import { FaInstagram, FaBars, FaXmark, FaRocket } from "react-icons/fa6";
+import { FiDownload, FiExternalLink } from "react-icons/fi";
 
 const navLinks = [
   { name: 'About', href: '#about' },
@@ -38,6 +38,20 @@ const Navbar = () => {
               {link.name}
             </a>
           ))}
+          <a
+            href="https://rocket.harshdagar.in"
+            target="_blank"
+            rel="noreferrer"
+            className="group relative inline-flex items-center gap-1.5 rounded-full border border-orange-400/40 bg-gradient-to-r from-cyan-500/15 via-orange-500/15 to-amber-500/15 px-3 py-1 text-xs font-semibold text-amber-200 shadow-sm shadow-orange-500/10 transition-all duration-200 hover:-translate-y-0.5 hover:border-orange-300/70 hover:from-cyan-500/25 hover:to-orange-500/25 hover:text-white hover:shadow-md hover:shadow-orange-500/20"
+          >
+            <span className="relative flex h-2 w-2">
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-orange-400 opacity-75"></span>
+              <span className="relative inline-flex h-2 w-2 rounded-full bg-orange-400"></span>
+            </span>
+            <FaRocket className="text-xs text-orange-300 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+            <span>Rocket</span>
+            <FiExternalLink className="text-[11px] text-zinc-300/80" />
+          </a>
         </div>
 
         {/* Desktop Socials & Resume CTA */}
@@ -71,7 +85,7 @@ const Navbar = () => {
           </a>
           <a
             className="ml-2 flex items-center gap-1.5 rounded-lg border border-cyan-400/30 bg-cyan-400/10 px-3 py-1.5 text-xs font-semibold text-cyan-200 transition duration-200 hover:bg-cyan-400/20 hover:text-cyan-100"
-            href="/Harsh_Resume.pdf"
+            href="/Harsh_Dagar_Resume.pdf"
             target="_blank"
             rel="noreferrer"
           >
@@ -84,7 +98,7 @@ const Navbar = () => {
         <div className="flex items-center gap-2 md:hidden">
           <a
             className="flex items-center gap-1 rounded-lg border border-cyan-400/30 bg-cyan-400/10 px-2.5 py-1 text-xs font-semibold text-cyan-200"
-            href="/Harsh_Resume.pdf"
+            href="/Harsh_Dagar_Resume.pdf"
             target="_blank"
             rel="noreferrer"
           >
@@ -115,6 +129,19 @@ const Navbar = () => {
                   {link.name}
                 </a>
               ))}
+              <a
+                href="https://rocket.harshdagar.in"
+                target="_blank"
+                rel="noreferrer"
+                onClick={() => setMobileMenuOpen(false)}
+                className="flex items-center justify-between rounded-lg border border-orange-400/40 bg-gradient-to-r from-cyan-500/15 to-orange-500/15 px-3 py-2 text-sm font-semibold text-amber-200 hover:border-orange-300/60 hover:text-white"
+              >
+                <span className="flex items-center gap-2">
+                  <FaRocket className="text-orange-300" />
+                  <span>Rocket — Live App</span>
+                </span>
+                <FiExternalLink className="text-sm" />
+              </a>
               <div className="pt-3 border-t border-zinc-800 flex items-center justify-around text-xl text-zinc-300">
                 <a
                   href="https://www.linkedin.com/in/harsh-dagar-716125256/"

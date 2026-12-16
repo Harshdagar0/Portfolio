@@ -2,6 +2,7 @@ import { motion } from "motion/react";
 import {
   SiC,
   SiJavascript,
+  SiTypescript,
   SiReact,
   SiHtml5,
   SiCss3,
@@ -12,6 +13,7 @@ import {
   SiShopify,
   SiNodedotjs,
   SiExpress,
+  SiNestjs,
   SiMysql,
   SiMongodb,
   SiRedis,
@@ -21,8 +23,10 @@ import {
   SiVercel,
   SiGithub,
   SiApachekafka,
+  SiWebrtc,
+  SiSocketdotio,
 } from "react-icons/si";
-import { TbApi, TbServerCog, TbShieldLock } from "react-icons/tb";
+import { TbApi, TbServerCog, TbShieldLock, TbPlugConnected } from "react-icons/tb";
 
 const sectionTransition = { duration: 0.4, delay: 0.08 };
 const rowTransition = { duration: 0.45, delay: 0.1 };
@@ -31,6 +35,7 @@ const view = { once: true, amount: 0.2 };
 const skillIcons = {
   "C": <SiC className="text-blue-400" />,
   "JavaScript": <SiJavascript className="text-yellow-400" />,
+  "TypeScript": <SiTypescript className="text-blue-500" />,
   "React.js": <SiReact className="text-cyan-400" />,
   "HTML": <SiHtml5 className="text-orange-500" />,
   "CSS": <SiCss3 className="text-blue-500" />,
@@ -41,11 +46,13 @@ const skillIcons = {
   "Shopify": <SiShopify className="text-emerald-400" />,
   "Node.js": <SiNodedotjs className="text-emerald-500" />,
   "Express.js": <SiExpress className="text-zinc-200" />,
+  "NestJS": <SiNestjs className="text-rose-500" />,
   "Sequelize (ORM)": <TbServerCog className="text-cyan-400" />,
   "REST APIs": <TbApi className="text-orange-400" />,
   "Microservices Architecture": <TbServerCog className="text-teal-400" />,
   "IAM": <TbShieldLock className="text-amber-400" />,
   "RBAC": <TbShieldLock className="text-emerald-400" />,
+  "E2EE / Web Crypto": <TbShieldLock className="text-cyan-400" />,
   "MySQL": <SiMysql className="text-sky-400" />,
   "MongoDB": <SiMongodb className="text-emerald-400" />,
   "Redis": <SiRedis className="text-red-500" />,
@@ -56,12 +63,15 @@ const skillIcons = {
   "Vercel": <SiVercel className="text-zinc-100" />,
   "GitHub": <SiGithub className="text-zinc-200" />,
   "Apache Kafka": <SiApachekafka className="text-rose-400" />,
+  "WebRTC": <SiWebrtc className="text-emerald-400" />,
+  "Socket.IO": <SiSocketdotio className="text-zinc-100" />,
+  "WebSockets": <TbPlugConnected className="text-cyan-400" />,
 };
 
 const skillGroups = [
   {
     title: "Programming Languages",
-    items: ["JavaScript", "C"],
+    items: ["JavaScript", "TypeScript", "C"],
   },
   {
     title: "Frontend Development",
@@ -69,15 +79,15 @@ const skillGroups = [
   },
   {
     title: "Backend Development",
-    items: ["Node.js", "Express.js", "REST APIs", "Microservices Architecture", "Sequelize (ORM)", "IAM", "RBAC"],
+    items: ["Node.js", "NestJS", "Express.js", "REST APIs", "Microservices Architecture", "Sequelize (ORM)", "IAM", "RBAC", "E2EE / Web Crypto"],
   },
   {
     title: "Databases & Caching",
     items: ["MongoDB", "MySQL", "Redis"],
   },
   {
-    title: "Message Broker & Streaming",
-    items: ["Apache Kafka"],
+    title: "Real-Time, P2P & Streaming",
+    items: ["WebRTC", "Socket.IO", "WebSockets", "Apache Kafka"],
   },
   {
     title: "Tools, Platforms & Cloud",
