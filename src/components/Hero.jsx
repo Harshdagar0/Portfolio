@@ -73,7 +73,7 @@ function Hero() {
             <FiArrowRight className="transition-transform duration-200 group-hover:translate-x-1" />
           </a>
           <a
-            href="/Harsh_Resume.pdf"
+            href="/Harsh_Dagar_Resume.pdf"
             target="_blank"
             rel="noreferrer"
             className="flex items-center gap-2 rounded-xl border border-zinc-700 bg-zinc-900/60 px-5 py-2.5 text-sm font-medium text-zinc-200 transition-all duration-200 hover:border-zinc-500 hover:bg-zinc-800"
